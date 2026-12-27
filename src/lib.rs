@@ -1,6 +1,7 @@
 //! LUMI's portable simulation and animation engine.
 pub mod art;
 pub mod atlas;
+pub mod bubbles;
 pub mod chat;
 mod composite;
 pub mod habitat;
