@@ -3,6 +3,7 @@ pub mod art;
 pub mod atlas;
 pub mod chat;
 mod composite;
+pub mod habitat;
 pub mod ink;
 pub mod journal;
 pub mod learning;
