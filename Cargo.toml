@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.88"
 description = "LUMI · an offline-first companion for the Windows desktop"
 license = "MIT"
+default-run = "lumi"
 
 [dependencies]
 tiny-skia = "0.11.4"
