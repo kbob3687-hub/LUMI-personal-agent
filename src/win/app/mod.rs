@@ -1,6 +1,8 @@
 mod actions;
 mod events;
 mod nearby;
+#[cfg(test)]
+mod reel;
 mod verify;
 use super::{
     book::{self, Entry, Op, Page, Panel, State, Switch},
